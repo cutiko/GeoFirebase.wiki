@@ -11,9 +11,7 @@
         @Override
         protected void results(List<GeoPlace> geoPods) {
             for (GeoPlace geoPlace : geoPods) {
-                LatLng latLng = new LatLng(geoPlace.getLatitude(), geoPlace.getLongitude());
-                Marker marker = googleMap.addMarker(new MarkerOptions().position(latLng));
-                marker.setTag(geoPlace);
+                //TODO do something with your objects
             }
         }
     };
