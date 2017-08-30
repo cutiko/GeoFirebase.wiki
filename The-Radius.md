@@ -1,3 +1,22 @@
+
+```
+    new GeoEvent<GeoPlace>(
+            latitude,
+            longitude,
+            GeoDistances.TWO_KM,
+            GeoPlace.class,
+            "locations",
+            "cl"
+    ) {
+        @Override
+        protected void results(List<GeoPlace> geoPods) {
+            for (GeoPlace geoPlace : geoPods) {
+                //TODO do something with your objects
+            }
+        }
+    };
+```
+
 The library provide a class with constants to use as your 3rd argument `GeoDistances`, most of the radius you need will be there, but for other cases this is the trick:
 
  - 0.01 = 1KM
